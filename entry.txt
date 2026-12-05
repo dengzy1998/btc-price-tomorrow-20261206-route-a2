@@ -1,0 +1,1 @@
+BTC $43,094 at 21:00 WIB 6 Dec 2026. The Dec 4 quantum-panic flush ran $48,011 to a $41,541 low on $3.7B liquidations; 24% retrace — the Dec 5 winner's validated ratio: 41,541+0.24x6,470=43,094, $69 under the $43,162.69 largest-liq. Below $41,541 on a 4h close invalidates it.
